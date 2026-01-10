@@ -1,0 +1,9 @@
+services:
+  monitor-app:
+    build: .
+    ports:
+      - "8550:8550" # Mapea el puerto del contenedor al de tu PC
+    volumes:
+      - .:/app # "Hot Reload": si cambias el código en Antigravity, se actualiza en el contenedor
+    environment:
+      - PYTHONUNBUFFERED=1
